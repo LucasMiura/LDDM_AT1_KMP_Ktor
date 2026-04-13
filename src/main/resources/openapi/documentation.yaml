@@ -1,0 +1,129 @@
+openapi: 3.0.0
+info:
+  title: Restaurant API
+  version: 1.0.0
+
+paths:
+  /products:
+    get:
+      summary: Lista todos os produtos
+      responses:
+        '200':
+          description: OK
+
+    post:
+      summary: Cria um novo produto
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Produto criado
+
+  /products/{id}:
+    get:
+      summary: Busca produto por ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: OK
+
+    put:
+      summary: Atualiza produto
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Atualizado
+
+    delete:
+      summary: Remove produto
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Deletado
+
+  /orders:
+    get:
+      summary: Lista pedidos
+      responses:
+        '200':
+          description: OK
+
+    post:
+      summary: Cria pedido
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Criado
+
+  /orders/{id}:
+    get:
+      summary: Busca pedido por ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: OK
+
+    put:
+      summary: Atualiza pedido
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        '200':
+          description: Atualizado
+
+    delete:
+      summary: Remove pedido
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Deletado
