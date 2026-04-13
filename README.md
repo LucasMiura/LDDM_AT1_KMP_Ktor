@@ -102,4 +102,4 @@ src/
 
 ## 👨‍💻 Autor
 
-Lucas Miura
+Lucas do Nascimento Miura
